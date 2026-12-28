@@ -54,7 +54,9 @@
         <div><label>Name <span class="req">*</span></label><input name="name" required></div>
         <div><label>Practice / Company</label><input name="practice"></div>
         <div><label>Email <span class="req">*</span></label><input type="email" name="email" required></div>
-        <div><label>Phone</label><input name="phone"></div>
+        <div><label for="equipment-request-phone">Phone</label><input type="tel" id="equipment-request-phone" name="phone" autocomplete="tel"></div>
+        <div class="sms-opt-in"><label><input type="checkbox" name="sms-consent" value="yes"> I agree to receive texts from Nikola Medical Equipment, Inc. about equipment inquiries, quotes, orders, shipping, service appointments and customer support.</label>
+          <p>Optional. Messaging frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help. <a href="/privacy-policy/">Privacy Policy</a> and <a href="/sms-terms/">SMS Terms and Conditions</a>.</p></div>
         <div><label>ZIP Code</label><input name="zip"></div>
         <div><label>Category</label><input name="category" placeholder="Chair, sterilizer, imaging…"></div>
         <div><label>Manufacturer</label><input name="manufacturer" placeholder="A-dec, Midmark, Sirona…"></div>
@@ -79,7 +81,9 @@
         <div><label>Name <span class="req">*</span></label><input name="name" required></div>
         <div><label>Office / Company</label><input name="office"></div>
         <div><label>Email <span class="req">*</span></label><input type="email" name="email" required></div>
-        <div><label>Phone</label><input name="phone"></div>
+        <div><label for="equipment-sale-phone">Phone</label><input type="tel" id="equipment-sale-phone" name="phone" autocomplete="tel"></div>
+        <div class="sms-opt-in"><label><input type="checkbox" name="sms-consent" value="yes"> I agree to receive texts from Nikola Medical Equipment, Inc. about equipment inquiries, quotes, orders, shipping, service appointments and customer support.</label>
+          <p>Optional. Messaging frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help. <a href="/privacy-policy/">Privacy Policy</a> and <a href="/sms-terms/">SMS Terms and Conditions</a>.</p></div>
         <div><label>ZIP / Location</label><input name="zip"></div>
         <div><label>Equipment</label><input name="equipment" placeholder="What are you selling?"></div>
         <div><label>Manufacturer</label><input name="manufacturer"></div>
@@ -105,7 +109,9 @@
         <div><label>Name <span class="req">*</span></label><input name="name" required></div>
         <div><label>Practice / Company</label><input name="practice"></div>
         <div><label>Email <span class="req">*</span></label><input type="email" name="email" required></div>
-        <div><label>Phone</label><input name="phone"></div>
+        <div><label for="service-request-phone">Phone</label><input type="tel" id="service-request-phone" name="phone" autocomplete="tel"></div>
+        <div class="sms-opt-in"><label><input type="checkbox" name="sms-consent" value="yes"> I agree to receive texts from Nikola Medical Equipment, Inc. about equipment inquiries, quotes, orders, shipping, service appointments and customer support.</label>
+          <p>Optional. Messaging frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help. <a href="/privacy-policy/">Privacy Policy</a> and <a href="/sms-terms/">SMS Terms and Conditions</a>.</p></div>
         <div><label>ZIP / Location</label><input name="zip"></div>
         <div><label>Equipment</label><input name="equipment"></div>
         <div class="full"><label>Urgency</label><select name="urgency"><option value="">Select…</option><option>Emergency — down now</option><option>This week</option><option>Flexible</option></select></div>
@@ -125,7 +131,9 @@
       <div class="grid">
         <div><label>Name <span class="req">*</span></label><input name="name" required></div>
         <div><label>Email <span class="req">*</span></label><input type="email" name="email" required></div>
-        <div><label>Phone</label><input name="phone"></div>
+        <div><label for="shipping-quote-phone">Phone</label><input type="tel" id="shipping-quote-phone" name="phone" autocomplete="tel"></div>
+        <div class="sms-opt-in"><label><input type="checkbox" name="sms-consent" value="yes"> I agree to receive texts from Nikola Medical Equipment, Inc. about equipment inquiries, quotes, orders, shipping, service appointments and customer support.</label>
+          <p>Optional. Messaging frequency may vary. Message and data rates may apply. Reply STOP to opt out or HELP for help. <a href="/privacy-policy/">Privacy Policy</a> and <a href="/sms-terms/">SMS Terms and Conditions</a>.</p></div>
         <div><label>Destination ZIP</label><input name="zip"></div>
         <div><label>Delivery location</label><select name="location-type"><option value="">Select…</option><option>Commercial</option><option>Residential</option></select></div>
         <div><label>Liftgate needed?</label><select name="liftgate"><option value="">Select…</option><option>Yes</option><option>No</option><option>Unsure</option></select></div>
@@ -185,6 +193,7 @@
     </div>
     <div class="footer-copy">© 2026 Nikola Medical Equipment, Inc. All rights reserved.</div>
   </div>
+  <nav class="policy-links" aria-label="Website policies"><a href="/privacy-policy/">Privacy Policy</a> <a href="/sms-terms/">SMS Terms and Conditions</a></nav>
 </footer>
 
 </body>
